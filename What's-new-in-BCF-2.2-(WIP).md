@@ -8,7 +8,7 @@ Servers are required to return human-friendly project identifiers for each topic
 
 Must include all possible user choices for enumerated fields including the current value. 
 
-# Services Changed 
+# Changed Services 
 
 ## GET Project Extension Service
 
@@ -34,13 +34,44 @@ Must include all possible user choices for enumerated fields including the curre
 
 1. Returned topic must include a `server_id`
 
-## Services Added
+## POST Comment Service
+
+1. Clients can provide a desired `guid`
+
+## POST Viewpoint Service
+
+1. Clients can provide a desired `guid`
+2. Direction must not be a zero vector
+
+## All Document Reference Services
+
+In GET, POST and PUT Document References the `url` and the `document_guid` fields are mutually exclusive.
+
+## POST Document Reference Service
+
+The `url` and the `document_guid` fields are mutually exclusive.
+
+## POST Document Reference Service
+
+The `url` and the `document_guid` fields are mutually exclusive.
+
+# Topic Event Service
+
+_GET **Topics** events_ and _GET **Topic** events_ services can return additional `stage_added` `stage_updated` and `stage_removed` events.
+
+# Added Services
 
 ## DELETE Topic Service
 
+Deletes a single topic.
+
 ## DELETE Comment Service
 
+Deletes a single comment.
+
 ## DELETE Viewpoint Service
+
+Deletes a single viewpoint.
 
 ## GET Project Files Information Service
 
