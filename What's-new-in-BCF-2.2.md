@@ -1,4 +1,4 @@
-#1 New Concepts and Semantic Changes
+# New Concepts and Semantic Changes
 
 ## Topic Identifiers
 
