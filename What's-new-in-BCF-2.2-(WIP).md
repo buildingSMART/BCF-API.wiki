@@ -75,6 +75,8 @@ Deletes a single viewpoint.
 
 ## GET Project Files Information Service
 
+User friendly listing of _Project Files_ to streamline the association of topics and models.  
+
 # Services Deleted
 
 ## Authentication Services
