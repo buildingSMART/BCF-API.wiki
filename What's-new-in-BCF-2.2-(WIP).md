@@ -19,20 +19,24 @@ Must include all possible user choices for enumerated fields including the curre
 
 1. Added filters - `priority` and `server_id` 
 2. Added sort parameter - `server_id`
-3. Returned topics must include a `server_id` 
+3. Returned topics must include a `server_id`
+3. Topic `index` is deprecated and will be removed in the next major release
 
 ## POST Topic Service
 
 1. Clients can provide a desired `guid`
 2. Returned topic must include a `server_id`
+3. Topic `index` is deprecated and will be removed in the next major release
 
 ## GET Topic Service
 
 1. Returned topic must include a `server_id`
+2. Topic `index` is deprecated and will be removed in the next major release
 
 ## PUT Topic Service
 
 1. Returned topic must include a `server_id`
+2. Topic `index` is deprecated and will be removed in the next major release
 
 ## POST Comment Service
 
@@ -76,6 +80,10 @@ Deletes a single viewpoint.
 ## GET Project Files Information Service
 
 User friendly listing of _Project Files_ to streamline the association of topics and models.  
+
+## GET Snapshot Thumbnail Service
+
+As proposed in [BCF-XML/#186](https://github.com/buildingSMART/BCF-XML/issues/186) as service that would allow clients to request a snapshot thumbnail from the server.
 
 # Services Deleted
 
