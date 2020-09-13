@@ -42,6 +42,11 @@ Must include all possible user choices for enumerated fields including the curre
 1. Returned topic must include a `server_id`
 2. Topic `index` is deprecated and will be removed in the next major release
 
+## All Comment Services
+
+1. Clarify ClippingPlane Direction [#193](https://github.com/buildingSMART/BCF-XML/issues/193)
+2. Comment text should not be empty [#196](https://github.com/buildingSMART/BCF-XML/issues/196)
+
 ## POST Comment Service
 
 1. Clients can provide a desired `guid`
