@@ -44,8 +44,7 @@ Must include all possible user choices for enumerated fields including the curre
 
 ## All Comment Services
 
-1. Clarify ClippingPlane Direction [#193](https://github.com/buildingSMART/BCF-XML/issues/193)
-2. Comment text should not be empty [#196](https://github.com/buildingSMART/BCF-XML/issues/196)
+1. Comment text should not be empty [#196](https://github.com/buildingSMART/BCF-XML/issues/196)
 
 ## POST Comment Service
 
@@ -55,6 +54,7 @@ Must include all possible user choices for enumerated fields including the curre
 
 1. Clients can provide a desired `guid`
 2. Direction must not be a zero vector
+3. Clarify ClippingPlane Direction [#193](https://github.com/buildingSMART/BCF-XML/issues/193)
 
 ## All Document Reference Services
 
