@@ -44,11 +44,11 @@ Must include all possible user choices for enumerated fields including the curre
 
 ## All Comment Services
 
-1. Comment text should not be empty [#196](https://github.com/buildingSMART/BCF-XML/issues/196)
+Comment text should not be empty [#196](https://github.com/buildingSMART/BCF-XML/issues/196)
 
 ## POST Comment Service
 
-1. Clients can provide a desired `guid`
+Clients can provide a desired `guid`
 
 ## POST Viewpoint Service
 
@@ -68,41 +68,32 @@ The `url` and the `document_guid` fields are mutually exclusive.
 
 The `url` and the `document_guid` fields are mutually exclusive.
 
-# Topic Event Service
+### Topic Event Service
 
 _GET **Topics** events_ and _GET **Topic** events_ services can return additional `stage_added` `stage_updated` and `stage_removed` events.
 
 # Added Services
 
-## DELETE Topic Service
+## DELETE 'Object' Services
 
-Deletes a single topic.
+1. DELETE Topic Service - deletes a single topic
+2. DELETE Comment Service - deletes a single comment.
+3. DELETE Viewpoint Service - deletes a single viewpoint.
 
-## DELETE Comment Service
+## GET Project Files Information Service 
+User friendly listing of _Project Files_ to streamline the association of topics and models  
 
-Deletes a single comment.
-
-## DELETE Viewpoint Service
-
-Deletes a single viewpoint.
-
-## GET Project Files Information Service
-
-User friendly listing of _Project Files_ to streamline the association of topics and models.  
-
-## GET Snapshot Thumbnail Service
-
-As proposed in [BCF-XML/#186](https://github.com/buildingSMART/BCF-XML/issues/186) as service that would allow clients to request a snapshot thumbnail from the server.
+## GET Snapshot Thumbnail Service 
+As proposed in [BCF-XML/#186](https://github.com/buildingSMART/BCF-XML/issues/186) as service that would allow clients to request a snapshot thumbnail from the server
 
 # Services Deleted
 
-## Authentication Services
+1. Versions Service
+2. Authentication Services
 
-Moved under the Open CDE API Foundations. 
+Both have Moved under the Open CDE API Foundations. 
 
 --- 
-# Open CDE APIs Foundations
-
-### Binary file Uploads
-
-### Difference Between `null` and Empty Lists
+#### Open CDE APIs Foundations
+1. Binary file Uploads
+2. Difference Between `null` and Empty Lists
