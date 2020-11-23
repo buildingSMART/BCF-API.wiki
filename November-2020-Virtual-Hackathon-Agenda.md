@@ -21,7 +21,8 @@ Format: 2 session, 1:20h each with a 20 minute break in-between.
 ## Day 2
 
 ### Session 1:
-- Review output from Day 1/Session 2 and discuss any outstanding topics              
+- Review output from Day 1/Session 2 and discuss any outstanding topics
+- Present plans for delivery of documents API in H1 CY 2021 (Yoram)             
 - Finalise Foundation 1.0
 - Hack, integrate, test
 - Review BCF 2.2 candidate specification, align BCF XML and BCF API
