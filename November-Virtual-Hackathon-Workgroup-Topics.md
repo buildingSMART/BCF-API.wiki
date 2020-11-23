@@ -4,7 +4,7 @@
 | Group | Topic | Comment / Status |
 | ------| ------| -----------------|
 | 1 | Review the [Foundation release candidate](https://github.com/buildingSMART/shared-common-API) and correct typos and misrepresentations. Create issue if needed | |
-| 2 | Discuss and if accepted create a pull request for [Issue 2](https://github.com/buildingSMART/shared-common-API/issues/2) | |
+| 2 | Discuss and if accepted create a pull request for [Issue 2](https://github.com/buildingSMART/shared-common-API/issues/2) | up for discussion |
 | 3 | https://github.com/buildingSMART/shared-common-API/issues/3 | | 
 | 4 | https://github.com/buildingSMART/shared-common-API/issues/4 | | 
 | 5 | BCF-XML create an issue an a pull request for `server_id` |  |
