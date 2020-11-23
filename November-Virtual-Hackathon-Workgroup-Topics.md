@@ -18,5 +18,6 @@
 | 3 | https://github.com/buildingSMART/BCF-API/issues/189 - create pull request, prepare discussion | 
 | 4 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/228  | 
 | 5 | Review BCF XML for changes from BCF API that need to be ported over (created issues) |
-| 1 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/pull/240  |
-| 2 | Review BCF API for changes from BCF XML that need to be ported over (created issues) | 
+| 1 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/211   |
+| 2 | Review BCF API for changes from BCF XML that need to be ported over (created issues) |
+| 3 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/pull/240 |
