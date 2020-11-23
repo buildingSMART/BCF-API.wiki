@@ -10,7 +10,7 @@
 | 5 | BCF-XML create an issue an a pull request for `server_id` |  |
 | 1 | Review (merge if possible) https://github.com/buildingSMART/BCF-XML/pull/184 | |
 | 2 | Review (merge if possible) https://github.com/buildingSMART/BCF-XML/pull/215 | |
-| 3 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/155 |  |
+| 3 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/155 | Seems to be merged already: https://github.com/buildingSMART/BCF-XML/tree/release_2_2/Documentation |
 | 4 | Implement and offer a pull request for https://github.com/buildingSMART/BCF-API/issues/202 | |
 | 5 | Implement https://github.com/buildingSMART/BCF-API/issues/226 | |
 | 1 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/205 |  |
