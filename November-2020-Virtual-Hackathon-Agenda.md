@@ -34,6 +34,7 @@ Format: 2 session, 1:20h each with a 20 minute break in-between.
 - https://github.com/buildingSMART/shared-common-API/issues/10
 - https://github.com/buildingSMART/shared-common-API/issues/2
 - https://github.com/buildingSMART/BCF-XML/issues/232
+- https://github.com/buildingSMART/BCF-API/issues/245
 - Debrief and confirm Day 2 Agenda (10:45 CET)
 
 ## Day 3:
