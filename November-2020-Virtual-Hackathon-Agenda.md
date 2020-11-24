@@ -42,7 +42,7 @@ Format: 2 session, 1:20h each with a 20 minute break in-between.
 ## Day 3:
 
 ### Session 1:
-- John Egan: Introduction to open information containers 
+- <del> John Egan: Introduction to open information containers </del>
 - Continue issue discussion and resolution / also in breakout sessions
 
 ### Session 2:
