@@ -5,7 +5,7 @@
 | ------| ------| -----------------|
 | 1 | Review the [Foundation release candidate](https://github.com/buildingSMART/shared-common-API) and correct typos and misrepresentations. Create issue if needed | Reviewed and issues created|
 | 2 | Discuss and if accepted create a pull request for [Issue 2](https://github.com/buildingSMART/shared-common-API/issues/2) | up for discussion |
-| 3 | https://github.com/buildingSMART/shared-common-API/issues/3 | Created PR https://github.com/buildingSMART/shared-common-API/pull/6 and added new issue https://github.com/buildingSMART/shared-common-API/issues/9| 
+| 3 | https://github.com/buildingSMART/shared-common-API/issues/3 | Created [PR](https://github.com/buildingSMART/shared-common-API/pull/6) (merged and issue closed) and added new issue https://github.com/buildingSMART/shared-common-API/issues/9 | 
 | 4 | https://github.com/buildingSMART/shared-common-API/issues/4 | Merged & closed | 
 | 5 | BCF-XML create an issue an a pull request for `server_id` | In progress. Created - [232](https://github.com/buildingSMART/BCF-XML/issues/232) [233](https://github.com/buildingSMART/BCF-XML/issues/233) and also raised a cleanup issue [235](https://github.com/buildingSMART/BCF-XML/issues/235) during the discussion |
 | 1 | Review (merge if possible) https://github.com/buildingSMART/BCF-XML/pull/184 | Approved, need write rights to merge|
