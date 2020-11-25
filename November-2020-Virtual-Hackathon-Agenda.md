@@ -59,6 +59,5 @@ Format: 2 session, 1:20h each with a 20 minute break in-between.
 
 
 
-
-# Issue Stash 
+ 
 
