@@ -35,15 +35,18 @@ Format: 2 session, 1:20h each with a 20 minute break in-between.
 - https://github.com/buildingSMART/shared-common-API/issues/10 (_discussed_)
 - https://github.com/buildingSMART/shared-common-API/issues/2 (_discussed_)
 - https://github.com/buildingSMART/BCF-XML/issues/232 (_discussed_)
-- https://github.com/buildingSMART/BCF-API/issues/245
-- https://github.com/buildingSMART/shared-common-API/issues/8
+
 - Debrief and confirm Day 2 Agenda (10:45 CET)
 
 ## Day 3:
 
 ### Session 1:
 - <del> John Egan: Introduction to open information containers </del>
-- Continue issue discussion and resolution / also in breakout sessions
+- https://github.com/buildingSMART/BCF-API/issues/245
+- https://github.com/buildingSMART/shared-common-API/issues/8
+- https://github.com/buildingSMART/BCF-XML/pull/238
+- https://github.com/buildingSMART/BCF-API/issues/237 (_discussed, not resolved_)
+
 
 ### Session 2:
 - (20 min) final issue discussion and resolution 
