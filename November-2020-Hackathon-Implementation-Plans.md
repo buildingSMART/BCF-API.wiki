@@ -5,6 +5,6 @@
 | Catenda | Initial BCF API 3.0 implemented; Started on BCF-XML  | ~ Jan 2021 | |
 | DDS | Not started, recently improved the end-to-end testing with servers | ~ Jan 2021 for internal testing | |
 | Graphisoft | Not started, currently supporting XML only | Unknown | |
-| xBIM | Not started | ETA Dec 2020 for XML, unknown for API  | Server access for API development (Aconex and Bimsync volunteered) |
+| xBIM and the Revit Plugin (by M.C)| Not started | ETA Dec 2020 for XML, unknown for API  | Server access for API development (Aconex and Bimsync volunteered) |
 | KUBUS | Not started, ETA for start unknown | Unknown | |
 | ALPLAN BIM+ | TBA | unknown | |
