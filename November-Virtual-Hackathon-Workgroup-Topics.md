@@ -13,12 +13,12 @@
 | 3 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/155 |  Merged | closed |
 | 4 | Implement and offer a pull request for https://github.com/buildingSMART/BCF-API/issues/202 | Merged an closed, XML: https://github.com/buildingSMART/BCF-XML/pull/234 and API: https://github.com/buildingSMART/BCF-API/pull/244 | closed |
 | 5 | Implement https://github.com/buildingSMART/BCF-API/issues/226 | Created a [pull request](https://github.com/buildingSMART/BCF-API/pull/248), reviewed and merged | closed |
-| 1 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/205 |  | open |
+| 1 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/205 |  | PR waiting for review & merge |
 | 2 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/227  | Agreed, not able to merge (Guid question); Merged | Closed |
 | 3 | https://github.com/buildingSMART/BCF-API/issues/189 - create pull request, prepare discussion |  Created issues to include error code in error responses https://github.com/buildingSMART/BCF-API/issues/245 https://github.com/buildingSMART/shared-common-API/issues/8| open |
 | 4 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/228  | Reviewed, merged & closed  | open |
 | 5 | Review BCF XML for changes from BCF API that need to be ported over (created issues) | | open |
-| 1 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/211   | | open |
+| 1 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/211   | | PR waiting for review & merge |
 | 2 | Review BCF API for changes from BCF XML that need to be ported over (created issues) | https://github.com/buildingSMART/BCF-API/issues/247 https://github.com/buildingSMART/BCF-API/issues/251 https://github.com/buildingSMART/BCF-API/issues/252 https://github.com/buildingSMART/BCF-API/issues/253 https://github.com/buildingSMART/BCF-API/issues/255 | open |
 | 3 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/pull/240 | Group 1 reviewed as well | open |
 | 4 | Create a pull request to specify 409 as the HTTP error code when a GUID exists |  | open|
