@@ -6,5 +6,5 @@
 | DDS | Client |Not started, recently improved the end-to-end testing with servers | ~ Jan 2021 for internal testing | 
 | Graphisoft | Client |Not started, currently supporting XML only | Unknown | 
 | xBIM and the Revit Plugin (by M.C)| Client| Not started | ETA Dec 2020 for XML, unknown for API  | 
-| KUBUS | Server | Not started, ETA for start unknown | Unknown | 
+| KUBUS / BIMcollab | Server & Client | Not started, ETA for start unknown | Unknown | 
 | ALLPLAN BIMplus | Server | TBA | unknown | 
