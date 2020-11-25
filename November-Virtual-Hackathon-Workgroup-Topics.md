@@ -12,7 +12,7 @@
 | 2 | Review (merge if possible) https://github.com/buildingSMART/BCF-XML/pull/215 | Seems to be merged already: https://github.com/buildingSMART/BCF-XML/tree/release_2_2/Documentation | closed |
 | 3 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/155 |  Merged | closed |
 | 4 | Implement and offer a pull request for https://github.com/buildingSMART/BCF-API/issues/202 | Merged an closed, XML: https://github.com/buildingSMART/BCF-XML/pull/234 and API: https://github.com/buildingSMART/BCF-API/pull/244 | closed |
-| 5 | Implement https://github.com/buildingSMART/BCF-API/issues/226 | Created a [pull request](https://github.com/buildingSMART/BCF-API/pull/248), waiting for review| open |
+| 5 | Implement https://github.com/buildingSMART/BCF-API/issues/226 | Created a [pull request](https://github.com/buildingSMART/BCF-API/pull/248), reviewed and merged | closed |
 | 1 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/205 |  | open |
 | 2 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/227  | Agreed, not able to merge (Guid question); Merged | Closed |
 | 3 | https://github.com/buildingSMART/BCF-API/issues/189 - create pull request, prepare discussion |  Created issues to include error code in error responses https://github.com/buildingSMART/BCF-API/issues/245 https://github.com/buildingSMART/shared-common-API/issues/8| open |
