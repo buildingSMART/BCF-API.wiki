@@ -7,4 +7,4 @@
 | Graphisoft | Not started, currently supporting XML only | Unknown | |
 | xBIM and the Revit Plugin (by M.C)| Not started | ETA Dec 2020 for XML, unknown for API  | Server access for API development (Aconex and Bimsync volunteered) |
 | KUBUS | Not started, ETA for start unknown | Unknown | |
-| ALPLAN BIM+ | TBA | unknown | |
+| ALLPLAN BIMplus | TBA | unknown | |
