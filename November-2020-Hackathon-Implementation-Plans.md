@@ -1,3 +1,13 @@
+
+## BCF 3.0 Implementation and Integration Plan
+
+1. Keep meeting weekly 
+2. Schedule a **BCF 3.0 Launch Hackathon** on the 17th and 18th of Feb 2021
+3. Create a slack channel for BCF 3.0 integration - everyone should communicate openly there so that we have cross-team awareness
+
+
+## BCF 3.0 Implementation tracking
+
 | Vendor | Server/Client |Status | ETA | 
 |--------|--------|-----|--------------|
 | Solibri| Client | Started with BCF XML 3.0, expecting an initial version by the end of the week | ~ end of Jan 2021 | 
