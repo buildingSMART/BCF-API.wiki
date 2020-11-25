@@ -19,7 +19,7 @@
 | 4 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/228  | Reviewed, merged & closed  | open |
 | 5 | Review BCF XML for changes from BCF API that need to be ported over (created issues) | | open |
 | 1 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/211   | | open |
-| 2 | Review BCF API for changes from BCF XML that need to be ported over (created issues) | | open |
+| 2 | Review BCF API for changes from BCF XML that need to be ported over (created issues) | https://github.com/buildingSMART/BCF-API/issues/247 https://github.com/buildingSMART/BCF-API/issues/251 | open |
 | 3 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/pull/240 | Group 1 reviewed as well | open |
 | 4 | Create a pull request to specify 409 as the HTTP error code when a GUID exists |  | open|
 | 5 | Update version 2.2 to 3.0 in both API and XML | Created an issue | open |
