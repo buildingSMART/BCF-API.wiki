@@ -1,5 +1,5 @@
 | Vendor | Status | ETA | Prerequisites | 
-|--------|--------|-----|
+|--------|--------|-----|--------------|
 | Solibri| Started with BCF XML 3.0, expecting an initial version by the end of the week | ~ end of Jan 2021 | |
 | Oracle Aconex | Started with BCF API and BCF XML | ~ Feb 2021 | |
 | Catenda | Initial BCF API 3.0 implemented; Started on BCF-XML  | ~ Jan 2021 | |
