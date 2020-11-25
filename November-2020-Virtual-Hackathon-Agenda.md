@@ -29,12 +29,12 @@ Format: 2 session, 1:20h each with a 20 minute break in-between.
 - (Veni) Enhance 2D markup and annotation to support features such as measurements and pins. (_Discussed and decided to defer to version 2.3_)
 - https://github.com/buildingSMART/BCF-API/pull/240 (_discussed_)
 - https://github.com/buildingSMART/BCF-API/issues/238 and also https://github.com/buildingSMART/BCF-API/issues/189 (_discussed_)
-- https://github.com/buildingSMART/BCF-API/issues/239
+- https://github.com/buildingSMART/BCF-API/issues/239 (_discussed_)
 - https://github.com/buildingSMART/BCF-API/issues/237 (_discussed, not resolved_)
-- https://github.com/buildingSMART/shared-common-API/issues/7
-- https://github.com/buildingSMART/shared-common-API/issues/10
-- https://github.com/buildingSMART/shared-common-API/issues/2
-- https://github.com/buildingSMART/BCF-XML/issues/232
+- https://github.com/buildingSMART/shared-common-API/issues/7 (_discussed_)
+- https://github.com/buildingSMART/shared-common-API/issues/10 (_discussed_)
+- https://github.com/buildingSMART/shared-common-API/issues/2 (_discussed_)
+- https://github.com/buildingSMART/BCF-XML/issues/232 
 - https://github.com/buildingSMART/BCF-API/issues/245
 - https://github.com/buildingSMART/shared-common-API/issues/8
 - Debrief and confirm Day 2 Agenda (10:45 CET)
