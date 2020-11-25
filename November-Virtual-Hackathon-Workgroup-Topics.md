@@ -7,7 +7,7 @@
 | 2 | Discuss and if accepted create a pull request for [Issue 2](https://github.com/buildingSMART/shared-common-API/issues/2) | up for discussion | closed |
 | 3 | https://github.com/buildingSMART/shared-common-API/issues/3 | Created [PR](https://github.com/buildingSMART/shared-common-API/pull/6) (merged and issue closed) and added new issue https://github.com/buildingSMART/shared-common-API/issues/9 | closed |
 | 4 | https://github.com/buildingSMART/shared-common-API/issues/4 | Merged & closed | closed |
-| 5 | BCF-XML create an issue an a pull request for `server_id` | In progress. Created - [232](https://github.com/buildingSMART/BCF-XML/issues/232) [233](https://github.com/buildingSMART/BCF-XML/issues/233) and also raised a cleanup issue [235](https://github.com/buildingSMART/BCF-XML/issues/235) during the discussion | open |
+| 5 | BCF-XML create an issue an a pull request for `server_id` | In progress. Created - [232](https://github.com/buildingSMART/BCF-XML/issues/232) [233](https://github.com/buildingSMART/BCF-XML/issues/233) and also raised a cleanup issue [235](https://github.com/buildingSMART/BCF-XML/issues/235) during the discussion. Both XML and API have been merged. | closed |
 | 1 | Review (merge if possible) https://github.com/buildingSMART/BCF-XML/pull/184 | Approved, need write rights to merge; Merged| closed | 
 | 2 | Review (merge if possible) https://github.com/buildingSMART/BCF-XML/pull/215 | Seems to be merged already: https://github.com/buildingSMART/BCF-XML/tree/release_2_2/Documentation | closed |
 | 3 | Review (merge if possible) https://github.com/buildingSMART/BCF-API/issues/155 |  Merged | closed |
