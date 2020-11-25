@@ -55,6 +55,7 @@ Format: 2 session, 1:20h each with a 20 minute break in-between.
 ### Session 2:
 - (20 min) final issue discussion and resolution 
 - Discuss how to implement, test and finalise the release (10am) 
+- Review breakout room activity
 
 
 
