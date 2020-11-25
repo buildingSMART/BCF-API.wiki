@@ -42,9 +42,9 @@ Format: 2 session, 1:20h each with a 20 minute break in-between.
 
 ### Session 1:
 - <del> John Egan: Introduction to open information containers </del>
-- https://github.com/buildingSMART/BCF-API/issues/245
-- https://github.com/buildingSMART/shared-common-API/issues/8
-- https://github.com/buildingSMART/BCF-XML/pull/238
+- https://github.com/buildingSMART/BCF-API/issues/245 (_discussed_)
+- https://github.com/buildingSMART/shared-common-API/issues/8 (_discussed_)
+- https://github.com/buildingSMART/BCF-XML/pull/238 (_discussed_)
 - https://github.com/buildingSMART/BCF-API/issues/237 (_discussed, not resolved_)
 
 #### Discussion Notes
