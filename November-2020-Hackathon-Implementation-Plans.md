@@ -19,4 +19,4 @@
 | KUBUS / BIMcollab | Server & Client | Not started, ETA for start unknown | Unknown | 
 | ALLPLAN BIMplus | Server | TBA | unknown | 
 | Asite | Server | Implementing| No ETA |
-| Trimble | Server | Progressing 2.1 support | No ETA | 
+| Trimble | Server | Progressing BCF 2.1 support | No ETA | 
