@@ -14,7 +14,9 @@
 | Oracle Aconex | Server |Started with BCF API and BCF XML | ~ Feb 2021 | 
 | Catenda | Server | Initial BCF API 3.0 implemented; Started on BCF-XML  | ~ Jan 2021 | 
 | DDS | Client |Not started, recently improved the end-to-end testing with servers | ~ Jan 2021 for internal testing | 
-| Graphisoft | Client |Not started, currently supporting XML only | Unknown | 
+| Graphisoft | Client |Not started, currently supporting XML only, would like to have more features, such as pins | Unknown | 
 | xBIM and the Revit Plugin (by M.C)| Client| Not started | ETA Dec 2020 for XML, unknown for API  | 
 | KUBUS / BIMcollab | Server & Client | Not started, ETA for start unknown | Unknown | 
 | ALLPLAN BIMplus | Server | TBA | unknown | 
+| Asite | Server | Implementing| No ETA |
+| Trimble | Server | Progressing 2.1 support | No ETA | 
