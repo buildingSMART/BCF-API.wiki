@@ -12,7 +12,7 @@
 |--------|--------|-----|--------------|
 | Solibri| Client | Started with BCF XML 3.0, expecting an initial version by the end of the week | ~ end of Jan 2021 | 
 | Oracle Aconex | Server |Started with BCF API and BCF XML | ~ Feb 2021 | 
-| Catenda | Server | Initial BCF API 3.0 implemented; Started on BCF-XML  | ~ Jan 2021 | 
+| Catenda | Server | Initial BCF API 3.0 implemented; Started on BCF-XML  | ~ Feb 2021 | 
 | DDS | Client |Not started, recently improved the end-to-end testing with servers | ~ Jan 2021 for internal testing | 
 | Graphisoft | Client |Not started, currently supporting XML only, would like to have more features, such as pins | Unknown | 
 | xBIM and the Revit Plugin (by M.C)| Client| Not started | ETA Dec 2020 for XML, unknown for API  | 
