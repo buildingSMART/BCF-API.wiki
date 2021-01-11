@@ -18,5 +18,5 @@
 | xBIM and the Revit Plugin (by M.C)| Client| Not started | ETA Jan 2021 for XML, unknown for API  | 
 | KUBUS / BIMcollab | Server & Client | Not started, ETA for start unknown | Unknown | 
 | ALLPLAN BIMplus | Server | TBA | unknown | 
-| Asite | Server | Implementing| No ETA |
+| Asite | Server | Implementing | No ETA |
 | Trimble | Server | Progressing BCF 2.1 support | No ETA | 
