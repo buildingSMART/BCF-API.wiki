@@ -20,3 +20,4 @@
 | ALLPLAN BIMplus | Server | TBA | unknown | 
 | Asite | Server | Implementing | No ETA |
 | Trimble | Server | Progressing BCF 2.1 support | No ETA | 
+| Bexel | Client | | |
