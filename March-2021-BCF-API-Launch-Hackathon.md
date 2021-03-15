@@ -5,13 +5,15 @@
   - Sort out BCF API connections
     - Solibri :heavy_check_mark: (allowed actions not yet implemented)
 	- DDS :heavy_check_mark: (no files services yet)
-	- Postman :x: (not set up yet, we'll use direct login)
+	- Postman :heavy_check_mark: 
+ 
+
+### Day 2
   - Finish merging of open Pull Requests on GitHub
     on BCF XML
   - Swagger Hub
   - Finish BCF XML test cases
-
-### Day 2
+  - Get a clean build
   - Focus on the BCF API testing
     -> Test Files Services in particular
   - Verify that feature parity exists between API and XML
