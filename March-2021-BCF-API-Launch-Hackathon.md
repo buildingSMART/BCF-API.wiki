@@ -1,0 +1,29 @@
+# BCF API Launch Hackathon
+15.03.2021
+## Agenda
+### Day 1
+  - Sort out BCF API connections
+    - Solibri :heavy_check_mark: (allowed actions not yet implemented)
+	- DDS :heavy_check_mark: (no files services yet)
+	- Postman :x: (not set up yet, we'll use direct login)
+  - Finish merging of open Pull Requests on GitHub
+    on BCF XML
+  - Swagger Hub
+  - Finish BCF XML test cases
+
+### Day 2
+  - Focus on the BCF API testing
+    -> Test Files Services in particular
+  - Verify that feature parity exists between API and XML
+  - Add test cases for the new features
+
+Breaks: 10 minutes every hour
+
+### Servers
+  - Aconex
+  - Bimsync
+
+### Clients
+  - DDS
+  - Solibri
+  - Postman
