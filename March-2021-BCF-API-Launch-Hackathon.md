@@ -10,6 +10,7 @@
 
 ### Day 2
   - Discuss the "empty lists" in BCF-XML, e.g. Lines, DocumentReferences
+    > - Decision: empty lists are allowed but not required. Changed BCF-XML 3.0 schema 
   - Finish merging of open Pull Requests on GitHub on BCF XML
   - Get a clean build
   - Discuss "Files" for XML and API
