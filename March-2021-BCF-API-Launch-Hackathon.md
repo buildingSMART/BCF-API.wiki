@@ -9,7 +9,7 @@
  
 
 ### Day 2
-  - Discuss the "empty lists" in BCF-XML, e.g. Lines, ReferenceDocuments
+  - Discuss the "empty lists" in BCF-XML, e.g. Lines, DocumentReferences
   - Finish merging of open Pull Requests on GitHub on BCF XML
   - Get a clean build
   - Discuss "Files" for XML and API
