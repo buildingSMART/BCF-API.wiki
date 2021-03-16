@@ -9,17 +9,18 @@
  
 
 ### Day 2
-  - Discuss the "empty lists" in BCF-XML, e.g. Lines, DocumentReferences
+  - :heavy_check_mark: Discuss the "empty lists" in BCF-XML, e.g. Lines, DocumentReferences
     > - Decision: empty lists are allowed but not required. Changed BCF-XML 3.0 schema 
-  - Finish merging of open Pull Requests on GitHub on BCF XML
-  - Get a clean build
-  - Discuss "Files" for XML and API
-  - Swagger Hub
-  - Focus on the BCF API testing
+  - :heavy_check_mark: Finish merging of open Pull Requests on GitHub on BCF XML
+  - :heavy_check_mark: Get a clean build
+  - :heavy_check_mark: Discuss "Files" for XML and API
+  - :heavy_check_mark: Swagger Hub
+  - :heavy_check_mark: Focus on the BCF API testing
     -> Test Files Services in particular
 
 ### Another time
-  - Add test cases for the new features
+  - :x: Add test cases for the new features
+      > Brainstorm on Monday  March 22nd 2021 with the group and assign people to add each test case 
   - Verify that feature parity exists between API and XML
 
 Breaks: 10 minutes every hour
