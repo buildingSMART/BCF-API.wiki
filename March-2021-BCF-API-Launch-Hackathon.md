@@ -9,15 +9,17 @@
  
 
 ### Day 2
-  - Finish merging of open Pull Requests on GitHub
-    on BCF XML
-  - Swagger Hub
-  - Finish BCF XML test cases
+  - Discuss the "empty lists" in BCF-XML, e.g. Lines, ReferenceDocuments
+  - Finish merging of open Pull Requests on GitHub on BCF XML
   - Get a clean build
+  - Discuss "Files" for XML and API
+  - Swagger Hub
   - Focus on the BCF API testing
     -> Test Files Services in particular
-  - Verify that feature parity exists between API and XML
+
+### Another time
   - Add test cases for the new features
+  - Verify that feature parity exists between API and XML
 
 Breaks: 10 minutes every hour
 
